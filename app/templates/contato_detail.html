@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class = "container">
+{% include 'nave.html' %}+.
+
+    <div class="row mt-4 d-flex flex-column align-items-center p-4 round border-primary shadow-lg">
+
+        <div class = "row mt-4" style="text-align: center;">
+            <h3 class="text-white ">Contato</h3>
+        </div>
+
+        <div class = "col-md-6 text-white">
+            Nome:
+            <input type="text" value = "{{obj.nome}}" class = "form-control bg-secundary" readonly>
+        </div>
+
+        <div class = "col-md-6 text-white">
+            E-mail:
+            <input type="text" value = "{{obj.email}}" class = "form-control bg-secundary" readonly>
+        </div>
+
+        <div class = "col-md-6 text-white">
+            Assunto:
+            <input type="text" value = "{{obj.assunto}}" class = "form-control bg-secundary" readonly>
+        </div>
+
+        <div class = "col-md-6 text-white">
+            Mensagem:
+            <textarea type="text" rows = "7" class = "form-control bg-secundary" readonly>{{obj.mensagem}}</textarea>
+        </div>
+            
+    </div>
+
+    
+
+    
+
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% block content %}  
+
+    <style>
+        body {
+            background-color: #3b3b3b;
+        }
+    </style>
+
+    <div class="container text-white mt-5">
+        <div class = "row" style="text-align: center;">
+            <h3 class = "text-white mt-1">Envio de Contatos</h3>
+            {% include 'nave.html' %}
+        </div>
+
+        <div>
+            <form action="" method="post" class="row mt-4 d-flex flex-column align-items-center p-4 round border-primary shadow-lg">
+                {{form.csrf_token}}
+
+                {{form.nome.label()}}
+                {{form.nome(class="form-control")}}
+
+                {{form.sobrenome.label()}}
+                {{form.sobrenome(class="form-control")}}
+
+                {{form.email.label()}}
+                {{form.email(class="form-control")}}
+
+                {{form.senha.label()}}
+                {{form.senha(class="form-control")}}
+
+                {{form.confirmacao_senha.label()}}
+                {{form.confirmacao_senha(class="form-control")}}
+
+                <div class = "row mt-4 d-flex flex-column align-items-center" style="max-width: 500px;">
+                    {{form.btnSubmit(class = "btn btn-primary col-12")}}
+                </div>
+            </form>
+        </div>
+    </div>  
+
+{% endblock %}
+
